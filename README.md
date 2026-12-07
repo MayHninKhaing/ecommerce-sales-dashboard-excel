@@ -2,6 +2,8 @@
 
 An Excel project that answers business questions about an e-commerce store, with an interactive dashboard you can filter by year, quarter and category.
 
+![E-commerce Dashboard](images/dashboard.png)
+
 ## What this project does
 
 I took a raw e-commerce dataset (customers, products, orders and reviews), cleaned it, and answered 9 business questions with pivot tables and charts. I then built one dashboard that shows everything on one page.
@@ -39,7 +41,7 @@ Revenue counts delivered and shipped orders only. Orders and average order value
 ## Files
 
 | File | What it is |
-| `E-commerce_Analysis_Dashboard.xlsx` | Earlier version with the pivot charts only |
+| `E-commerce_Analysis_Dashboard.xlsx` | 
 
 ## Sheets in the workbook
 
