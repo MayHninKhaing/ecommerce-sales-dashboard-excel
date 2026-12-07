@@ -2,7 +2,7 @@
 
 An Excel project that answers business questions about an e-commerce store, with an interactive dashboard you can filter by year, quarter and category.
 
-![E-commerce Dashboard](images/dashboard.png)
+![E-commerce Dashboard](https://github.com/MayHninKhaing/ecommerce-sales-dashboard-excel/blob/9e54f1007021bbe44632dcc8cb5df782c35580d3/Dashboard.png)
 
 ## What this project does
 
